@@ -1,0 +1,78 @@
+.my-posts {
+  max-width: 700px;
+  margin: 30px auto;
+  padding: 0 15px;
+  font-family: Arial, sans-serif;
+  color: #333;
+}
+
+.my-posts h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 28px;
+  color: #222;
+}
+
+.my-posts p {
+  text-align: center;
+  font-size: 16px;
+  color: #666;
+}
+
+.post-card {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  padding: 15px 20px;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.post-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.15);
+}
+
+.post-card img {
+  max-width: 100%;
+  border-radius: 10px;
+  margin-top: 10px;
+}
+
+.post-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.post-actions button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.post-actions button:first-child {
+  background-color: #007bff;
+  color: #fff;
+}
+
+.post-actions button:first-child:hover {
+  background-color: #0056b3;
+}
+
+.post-actions button:last-child {
+  background-color: #dc3545;
+  color: #fff;
+}
+
+.post-actions button:last-child:hover {
+  background-color: #a71d2a;
+}
+
+/* Loading & Error */
+.my-posts p {
+  padding: 10px 0;
+}
